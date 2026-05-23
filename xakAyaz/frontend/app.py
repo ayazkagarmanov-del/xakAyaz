@@ -3,15 +3,7 @@ import requests
 import folium
 from streamlit_folium import st_folium
 
-def fake_analysis(region_name):
-    return f"""
-📊 Аналитика региона: {region_name}
 
-✔ Развитая промышленная база  
-✔ Логистика соответствует требованиям  
-✔ Есть потенциал роста  
-✔ Подходит для производства сэндвич-панелей  
-"""
 st.title("🏭 Подбор региона для завода сэндвич-панелей")
 
 # ---------------------------
@@ -165,7 +157,7 @@ if result:
         if r.get("benefits"):
             st.write("✔ Льготы")
 
-        st.write(fake_analysis(r["name"]))
+        st.write(r["analysis"])
 
         st.divider()
 
@@ -201,9 +193,18 @@ if result:
 
         if name in coords:
 
+            color = "green"
+
+            if r["score"] < 120:
+                color = "orange"
+
+            if r["score"] < 90:
+                color = "red"
+
             folium.Marker(
                 coords[name],
-                popup=f"{name} | Score: {r['score']}"
+                popup=f"{name} | Score: {r['score']}",
+                icon=folium.Icon(color=color, icon="industry", prefix="fa")
             ).add_to(m)
 
     st_folium(
