@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Татарстан",
+    "electricity_cost": 5.1,
+    "gas": true,
+    "railway": true,
+    "salary": 65000,
+    "benefits": true,
+    "environment_score": 8
+  },
+  {
+    "name": "Калуга",
+    "electricity_cost": 5.8,
+    "gas": true,
+    "railway": false,
+    "salary": 60000,
+    "benefits": true,
+    "environment_score": 7
+  },
+  {
+    "name": "Новосибирск",
+    "electricity_cost": 6.5,
+    "gas": false,
+    "railway": true,
+    "salary": 70000,
+    "benefits": false,
+    "environment_score": 6
+  },
+  {
+    "name": "Башкортостан",
+    "electricity_cost": 5.0,
+    "gas": true,
+    "railway": true,
+    "salary": 62000,
+    "benefits": true,
+    "environment_score": 7
+  },
+  {
+    "name": "Свердловская область",
+    "electricity_cost": 6.1,
+    "gas": true,
+    "railway": true,
+    "salary": 68000,
+    "benefits": true,
+    "environment_score": 6
+  },
+  {
+    "name": "Челябинская область",
+    "electricity_cost": 5.9,
+    "gas": true,
+    "railway": true,
+    "salary": 61000,
+    "benefits": false,
+    "environment_score": 5
+  },
+  {
+    "name": "Краснодарский край",
+    "electricity_cost": 6.3,
+    "gas": true,
+    "railway": false,
+    "salary": 58000,
+    "benefits": true,
+    "environment_score": 9
+  },
+  {
+    "name": "Ростовская область",
+    "electricity_cost": 5.7,
+    "gas": true,
+    "railway": true,
+    "salary": 59000,
+    "benefits": true,
+    "environment_score": 7
+  },
+  {
+    "name": "Самарская область",
+    "electricity_cost": 5.4,
+    "gas": true,
+    "railway": true,
+    "salary": 63000,
+    "benefits": true,
+    "environment_score": 7
+  },
+  {
+    "name": "Ленинградская область",
+    "electricity_cost": 6.8,
+    "gas": true,
+    "railway": true,
+    "salary": 75000,
+    "benefits": false,
+    "environment_score": 8
+  },
+  {
+    "name": "Московская область",
+    "electricity_cost": 7.2,
+    "gas": true,
+    "railway": true,
+    "salary": 85000,
+    "benefits": true,
+    "environment_score": 6
+  },
+  {
+    "name": "Пермский край",
+    "electricity_cost": 5.6,
+    "gas": true,
+    "railway": true,
+    "salary": 61000,
+    "benefits": false,
+    "environment_score": 6
+  },
+  {
+    "name": "Омская область",
+    "electricity_cost": 5.3,
+    "gas": false,
+    "railway": true,
+    "salary": 57000,
+    "benefits": true,
+    "environment_score": 5
+  },
+  {
+    "name": "Тюменская область",
+    "electricity_cost": 5.2,
+    "gas": true,
+    "railway": true,
+    "salary": 72000,
+    "benefits": true,
+    "environment_score": 8
+  },
+  {
+    "name": "Белгородская область",
+    "electricity_cost": 5.5,
+    "gas": true,
+    "railway": false,
+    "salary": 56000,
+    "benefits": true,
+    "environment_score": 7
+  }
+]
